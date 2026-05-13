@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maquetación con divs</title>
+        <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="estilos_maquetacion.css">
+    <link rel='stylesheet' href='https://cdn-uicons.flaticon.com/4.0.0/uicons-bold-straight/css/uicons-bold-straight.css'>
+    <link rel='stylesheet' href='https://cdn-uicons.flaticon.com/4.0.0/uicons-solid-rounded/css/uicons-solid-rounded.css'>
+    <!-- Swiper CSS -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <div class="logo">
+                <!-- COLOCA TU LOGO AQUÍ -->
+                <a href="index.html">
+                    <img src="img/soslogo.jpg"  alt="Coloca tu logo aquí">
+                </a>
+            </div>
+
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="index.html"><i class="fi fi-bs-login-lock"></i>Inicio</a></li>
+                    
+                    <li class="dropdown">
+                        <a href="#"><i class="fi fi-sr-customer-care"></i>Servicios ▾</a>
+                        <ul class="dropdown-content">
+                            <li><a href="#">Diseño Digital</a></li>
+                            <li><a href="#">Páginas Web</a></li>
+                            <li><a href="#">Mantenimiento y redes de cómputo</a></li>
+                        </ul>
+                    </li>
+                   
+
+                    <li><a href="#">Proyectos</a></li>
+                    <li><a href="#">Contacto</a></li>
+                    <li><a href="login.html" class="btn-login">Login</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+<!-- Banner Principal -->
+<div class="swiper mainBanner">
+    <div class="swiper-wrapper">
+        
+        <!-- Slide 1 -->
+        <div class="swiper-slide">
+            <a href="tu-enlace-aqui.html" class="banner-link">
+                <img src="banner/sos.jpg" alt="Oferta 1">
+                <div class="banner-content">
+                    <div class="text-box">
+                        <h1>Sos durisimo</h1>
+                    </div>
+                </div>
+            </a>
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="swiper-slide">
+            <a href="otro-enlace.html" class="banner-link">
+                <img src="banner/sos2.jpg" alt="Oferta 2">
+                <div class="banner-content">
+                    <div class="text-box">
+                        <h1>Sos increible</h1>
+                    </div>
+                </div>
+            </a>
+        </div>
+        <!-- Slide 3 -->
+        <div class="swiper-slide">
+            <a href="otro-enlace.html" class="banner-link">
+                <img src="banner/sos3.jpg" alt="Oferta 2">
+                <div class="banner-content">
+                    <div class="text-box">
+                        <h1>Sos epico</h1>
+                    </div>
+                </div>
+            </a>
+        </div>
+
+    <!-- Slide 4 -->
+        <div class="swiper-slide">
+            <a href="tu-enlace-aqui.html" class="banner-link">
+                <img src="banner/supersos.jpg" alt="Oferta 1">
+                <div class="banner-content">
+                    <div class="text-box">
+                        <h1>Super Sos</h1>
+                    </div>
+                </div>
+            </a>
+        </div>
+
+        <!-- Slide 5 -->
+        <div class="swiper-slide">
+            <a href="otro-enlace.html" class="banner-link">
+                <img src="banner/black sos.jpg" alt="Oferta 2">
+                <div class="banner-content">
+                    <div class="text-box">
+                        <h1>Black Sos</h1>
+                    </div>
+                </div>
+            </a>
+        </div>
+        
+        <!-- Slide 6 -->
+        <div class="swiper-slide">
+            <a href="otro-enlace.html" class="banner-link">
+                <img src="banner/cool sos.jpg" alt="Oferta 2">
+                <div class="banner-content">
+                    <div class="text-box">
+                        <h1>Cool Sos</h1>
+                    </div>
+                </div>
+            </a>
+        </div>
+    </div>
+
+    <!-- Controles -->
+    <div class="swiper-button-next"></div>
+    <div class="swiper-button-prev"></div>
+    <div class="swiper-pagination"></div>
+</div>
+    <main class="container" style="padding: 100px 0;">
+        <h1 style="font-size: 3rem; margin-bottom: 20px;">Sos siendo cool</h1>
+        <p style="font-size: 1.2rem; max-width: 600px;">Sos es "Sonic" pero cortado para que suene chistoso según los YTPH's (Youtube Poop Hispanos).</p>
+        <!-- SECCIÓN DE NOTICIAS Y EVENTOS -->
+        <section class="seccion-info">
+            
+            <!-- FILA DE 2 CUADROS (Noticias Destacadas) -->
+            <h2 class="titulo-seccion">Noticias De Sos</h2>
+            <div class="contenedor-dos">
+                <div class="cuadro cuadro-grande">
+                    <div class="imagen-placeholder">Biografía de Shadow</div>
+                    <img src="img/Shadownoticias.jpg" alt="">
+                    <h3>Shadow the Hedgehog</h3>
+                    <p>El erizo negro y emo de toda la saga de Sonic, Shadow the Hedgehog, se da a conocer con una pequeña sinopsis de su personaje.</p>
+                    <a href="#" class="leer-mas">Leer más</a>
+                </div>
+                <div class="cuadro cuadro-grande">
+                    <div class="imagen-placeholder">Biografía de Silver</div>
+                    <img src="img/silvernoticias.jpg" alt="">
+                    <h3>Silver the Hedgehog</h3>
+                    <p>La cabra de toda la saga de Sonic, Silver the Hedgehog, se da a conocer con una pequeña sinopsis de su personaje.</p>
+                    
+                    <a href="#" class="leer-mas">Leer más</a>
+                </div>
+            </div>
+
+            <!-- FILA DE 3 CUADROS (Eventos o Info Rápida) -->
+            <h2 class="titulo-seccion">Videos de Referencia sobre Sos</h2>
+            <div class="contenedor-tres">
+    <!-- Cuadro con Imagen -->
+    <div class="cuadro cuadro-pequeno">
+        <div class="media-container">
+            No me deja cambiar imagenes jeje
+        </div>
+        <h4>Hola</h4>
+        <p>Hoy - 10:00 AM</p>
+    </div>
+
+    <!-- Cuadro con Video -->
+    <div class="cuadro cuadro-pequeno">
+        <div class="media-container">
+            <video controls>
+                <source src="vid/sos bailando.mp4" type="video/mp4">
+                Tu navegador no soporta videos.
+            </video>
+        </div>
+        <h4>Sos bailando</h4>
+        <p>Mañana sin falta - 04:00 PM</p>
+    </div>
+
+    <!-- Cuadro con Info Rápida (Solo texto si quieres) -->
+    <div class="cuadro cuadro-pequeno">
+        <div class="media-container">
+            <img src="img/Minisos.jpg" alt="Evento">
+        </div>
+        <h4>MiniSos</h4>
+        <p>Ayer - 09:00 AM</p>
+    </div>
+</div>
+</section>
+
+        
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>Contacto</h4>
+                    <p>📍 Av. de los Emprendedores 404</p>
+                    <p>📞 +52 993 123 4567</p>
+                    <p>✉️ hola@tupagina.com</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Ubicación</h4>
+                    <p>Villahermosa, Tabasco</p>
+                    <p>México, CP 86000</p>
+                    <a href="#">Ver en Google Maps</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Enlaces Rápidos</h4>
+                    <ul>
+                        <li><a href="#">Preguntas Frecuentes</a></li>
+                        <li><a href="#">Aviso de Privacidad</a></li>
+                        <li><a href="#">Soporte al Cliente</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2026 Nombre del alumno. Grado y grupo. Todos los derechos reservados.
+            </div>
+        </div>
+    </footer>
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script src="banner.js"></script>
+</body>
+</html>
